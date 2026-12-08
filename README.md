@@ -22,6 +22,7 @@ This project upgrades a Gaggia espresso machine with smart controls to improve y
 - **Steam and Hot Water mode**: Control the pump and valve to run the respective task.
 - **Safety Features**: Automatic shutoff if the system becomes unresponsive or overheats.
 - **User Interface**: Simple, intuitive display to control and monitor the machine.
+- **Adaptive Brew plugin Interface**: User inetrface for get recommandation using AI .
 
 ## Screenshots and Images
 
